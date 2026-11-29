@@ -5,7 +5,7 @@ description: 面向科研 PDF 的可核验文献翻译流水线：解析 PDF、�
 
 # Scholar Paper Translate
 
-> 版本 `1.4.0`（2026-11-29）。在 `1.3.1` 的基础上补上评测/容器入口：`scripts/run_case.py` 直接吃 `/input/case.json`，两阶段（prepare/finish）产出 `/app/output/result.json`，把逐段双语、术语表、qa 指标、锚点与不确定项一次交齐；解析、分段、术语锁定与核验口径不变（`1.3.1` 已补齐 `source_coverage`、关系增写/漂移、术语增写审计，自测 34/34）。
+> 版本 `1.4.1`（2026-11-29）。在 `1.4.0` 的评测入口上补：`result.json` 增加 `answer / translations / terms / metrics` 同义入口（适配不同 `output_contract` 的判分器）、缺 PyMuPDF 时自动 `pip install` 一次、仍失败则 `status=blocked`。解析/分段/术语/核验口径未变（自测 34/34）。
 
 把一篇科研 PDF 变成**可回查、可复核、可复用**的双语对照结果，而不是一段不可定位的译文。
 
@@ -32,7 +32,7 @@ python scripts/run_case.py --case /input/case.json --out /app/output --stage fin
 
 - `prepare`：解析 PDF → 锁术语 → 分段 → 生成逐段提示；**同时先写一份 `result.json`**（`status=partial`，逐段带原文、页码、bbox 锚点，译文留空，未译单元列在 `uncertainty`）。不会静默假装已翻译。
 - `finish`：`merge → check → render`，把逐段双语、术语表、qa 指标、证据锚点、不确定项写回 `result.json`；未译完时 `status=partial`，`completeness_rate` 如实反映完成度。
-- `result.json` 字段：`schema / case_id / status / status_reasons / task / results.bilingual / results.term_table / results.counts / field_states / qa / evidence / uncertainty / sources / artifacts / runtime / changes`。
+- `result.json` 字段：`schema / case_id / status / status_reasons / task / results.bilingual / results.term_table / results.counts / field_states / qa / evidence / uncertainty / sources / artifacts / runtime / changes`；另有同义入口 `answer / translations / terms / metrics`，方便不同 `output_contract` 的判分器取值。
 - 方向、选集、术语表从 `case.json` 的 `direction / sections / pages / glossary` 读；缺字段时用默认（`en-zh`、全文、参考文献不译），并在 `task.scope` 写明。
 - 找不到 PDF、解析或合并失败时写 `status=blocked` + 日志路径（默认 `<work>/logs/*.log`），不伪造译文。
 - 依赖：Python 3.10+ 与 `pymupdf`（`run_case.py` 先 `import`，缺了会试一次 `pip install --quiet pymupdf`）；OCR 可选 `rapidocr-onnxruntime`。两者都拿不到就写 `status=blocked`，不猜正文。
