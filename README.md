@@ -54,4 +54,5 @@ python scripts/run_case.py                                # 在 Skill 目录内�
 - 图表内部的示意文字不进入正文流；公式给保真近似 LaTeX，不保证可编译。
 - `trace/trace.jsonl` 由本次构建的原生轨迹转出，时间戳按步序重构（不是墙钟），命令与产物路径为真。
 - `execution/` 与 `trace/` 是 ARM 提交脚手架，不是 Skill 的运行时依赖，删掉不影响 `run_case.py`。
-- 本题作品未提供 GitHub 公开链接（`GITHUB_URL.txt` 缺），对应 5 分附加项按 0 分计。
+- 本题作品的公开地址：<https://github.com/CYH91234567/scholar-pdf-parse>（本包内容即该仓库内容，`GITHUB_URL.txt` 首行同此）。
+  仓库为 public，未登录浏览器可直接打开，作品入口是该仓库根目录的 `SKILL.md`。
