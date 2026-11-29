@@ -1,0 +1,1319 @@
+{
+ "schema": "scholar-paper-translate/glossary@1",
+ "direction": "en-zh",
+ "domain": "预训练语言模型（BERT）+ 通用 ML/NLP",
+ "version": "1.0.0",
+ "updated": "2026-11-27",
+ "maintainer": "scholar-paper-translate",
+ "notes": "BERT 专名与任务名以中文 NLP 文献惯用译法为准。与通用 ML 术语表合并使用时，术语 ID 不冲突（B 前缀）。",
+ "entries": [
+  {
+   "term_id": "B001",
+   "src": "BERT",
+   "src_variants": [
+    "BERT model"
+   ],
+   "target": "BERT",
+   "target_full": "BERT 模型",
+   "policy": "keep",
+   "forbidden": [
+    "伯特",
+    "贝特"
+   ],
+   "note": "模型专名保留英文。"
+  },
+  {
+   "term_id": "B002",
+   "src": "pre-training",
+   "src_variants": [
+    "pretraining",
+    "pre-trained",
+    "pre-train"
+   ],
+   "target": "预训练",
+   "policy": "translate",
+   "forbidden": [
+    "前置训练",
+    "预先训练"
+   ],
+   "note": "与 fine-tuning 成对出现。"
+  },
+  {
+   "term_id": "B003",
+   "src": "fine-tuning",
+   "src_variants": [
+    "finetuning",
+    "fine-tune",
+    "fine-tuned"
+   ],
+   "target": "微调",
+   "policy": "translate",
+   "forbidden": [
+    "精细调优",
+    "良好调优"
+   ],
+   "note": "下游任务适配阶段统一“微调”。"
+  },
+  {
+   "term_id": "B004",
+   "src": "bidirectional",
+   "src_variants": [
+    "bi-directional"
+   ],
+   "target": "双向",
+   "policy": "translate",
+   "forbidden": [
+    "双方向",
+    "双向性"
+   ],
+   "note": "指左右上下文同时建模。"
+  },
+  {
+   "term_id": "B005",
+   "src": "masked language model",
+   "src_variants": [
+    "masked language modeling",
+    "masked LM",
+    "MLM"
+   ],
+   "target": "掩码语言模型",
+   "target_full": "掩码语言模型（MLM）",
+   "policy": "translate",
+   "forbidden": [
+    "遮蔽语言模型",
+    "蒙版语言模型",
+    "掩蔽语言模型"
+   ],
+   "note": "首次出现可括注 MLM。"
+  },
+  {
+   "term_id": "B006",
+   "src": "next sentence prediction",
+   "src_variants": [
+    "next-sentence prediction",
+    "NSP"
+   ],
+   "target": "下一句预测",
+   "target_full": "下一句预测（NSP）",
+   "policy": "translate",
+   "forbidden": [
+    "下句预测",
+    "下一句预估"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "B007",
+   "src": "[CLS]",
+   "target": "[CLS]",
+   "policy": "keep",
+   "forbidden": [
+    "[分类]"
+   ],
+   "note": "特殊词元原样保留。"
+  },
+  {
+   "term_id": "B008",
+   "src": "[SEP]",
+   "target": "[SEP]",
+   "policy": "keep",
+   "forbidden": [
+    "[分隔]"
+   ],
+   "note": "特殊词元原样保留。"
+  },
+  {
+   "term_id": "B009",
+   "src": "[MASK]",
+   "target": "[MASK]",
+   "policy": "keep",
+   "forbidden": [
+    "[掩码]"
+   ],
+   "note": "特殊词元原样保留。"
+  },
+  {
+   "term_id": "B010",
+   "src": "WordPiece",
+   "src_variants": [
+    "word piece",
+    "wordpiece"
+   ],
+   "target": "WordPiece",
+   "policy": "keep",
+   "forbidden": [
+    "词片",
+    "词块"
+   ],
+   "note": "BERT 分词算法名保留英文；与 Attention 论文的 word-piece 译法分开管理。"
+  },
+  {
+   "term_id": "B011",
+   "src": "subword",
+   "src_variants": [
+    "subwords",
+    "sub-word"
+   ],
+   "target": "子词",
+   "policy": "translate",
+   "forbidden": [
+    "子单词",
+    "次词"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "B012",
+   "src": "downstream task",
+   "src_variants": [
+    "downstream tasks"
+   ],
+   "target": "下游任务",
+   "policy": "translate",
+   "forbidden": [
+    "后续任务",
+    "下行任务"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "B013",
+   "src": "natural language inference",
+   "src_variants": [
+    "NLI"
+   ],
+   "target": "自然语言推断",
+   "target_full": "自然语言推断（NLI）",
+   "policy": "translate",
+   "forbidden": [
+    "自然语言推理",
+    "自然语言演绎"
+   ],
+   "note": "GLUE 任务之一；中文文献亦用“推理”，本表锁定“推断”。"
+  },
+  {
+   "term_id": "B014",
+   "src": "question answering",
+   "src_variants": [
+    "QA",
+    "question-answering"
+   ],
+   "target": "问答",
+   "target_full": "问答（QA）",
+   "policy": "translate",
+   "forbidden": [
+    "问题回答",
+    "提问回答"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "B015",
+   "src": "named entity recognition",
+   "src_variants": [
+    "NER"
+   ],
+   "target": "命名实体识别",
+   "target_full": "命名实体识别（NER）",
+   "policy": "translate",
+   "forbidden": [
+    "命名主体识别",
+    "专名识别"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "B016",
+   "src": "sentence pair",
+   "src_variants": [
+    "sentence pairs"
+   ],
+   "target": "句子对",
+   "policy": "translate",
+   "forbidden": [
+    "句对",
+    "句子配对"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "B017",
+   "src": "cloze task",
+   "src_variants": [
+    "cloze"
+   ],
+   "target": "完形填空任务",
+   "policy": "translate",
+   "forbidden": [
+    "克漏字任务"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "B018",
+   "src": "language model",
+   "src_variants": [
+    "language models",
+    "LM"
+   ],
+   "target": "语言模型",
+   "policy": "translate",
+   "forbidden": [
+    "语文模型",
+    "语模型"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "B019",
+   "src": "autoencoder",
+   "src_variants": [
+    "auto-encoder"
+   ],
+   "target": "自编码器",
+   "policy": "translate",
+   "forbidden": [
+    "自动编码器",
+    "自编码机"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "B020",
+   "src": "corpus",
+   "src_variants": [
+    "corpora"
+   ],
+   "target": "语料库",
+   "policy": "translate",
+   "forbidden": [
+    "语料集",
+    "文集"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "B021",
+   "src": "benchmark dataset",
+   "src_variants": [
+    "benchmark suite",
+    "benchmark datasets"
+   ],
+   "target": "基准数据集",
+   "policy": "translate",
+   "forbidden": [
+    "标杆",
+    "基准测试集"
+   ],
+   "note": "GLUE 等评测集合语境。"
+  },
+  {
+   "term_id": "B022",
+   "src": "transfer learning",
+   "src_variants": [
+    "transfer learning"
+   ],
+   "target": "迁移学习",
+   "policy": "translate",
+   "forbidden": [
+    "传递学习",
+    "转移学习"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "B023",
+   "src": "task-specific",
+   "src_variants": [
+    "task specific"
+   ],
+   "target": "任务特定",
+   "target_variants": [
+    "任务专用"
+   ],
+   "policy": "translate",
+   "forbidden": [
+    "特定任务型",
+    "任务特殊"
+   ],
+   "note": "修饰架构/参数。"
+  },
+  {
+   "term_id": "B024",
+   "src": "input representation",
+   "src_variants": [
+    "input representations"
+   ],
+   "target": "输入表示",
+   "policy": "translate",
+   "forbidden": [
+    "输入表征",
+    "输入表达"
+   ],
+   "note": "§3.1 标题。"
+  },
+  {
+   "term_id": "B025",
+   "src": "special token",
+   "src_variants": [
+    "special tokens"
+   ],
+   "target": "特殊词元",
+   "policy": "translate",
+   "forbidden": [
+    "特殊标记",
+    "专用符号"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "B026",
+   "src": "segment embedding",
+   "src_variants": [
+    "segment embeddings"
+   ],
+   "target": "段嵌入",
+   "policy": "translate",
+   "forbidden": [
+    "句子段嵌入",
+    "分段嵌入"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "B027",
+   "src": "token embedding",
+   "src_variants": [
+    "token embeddings"
+   ],
+   "target": "词元嵌入",
+   "policy": "translate",
+   "forbidden": [
+    "标记嵌入",
+    "令牌嵌入"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "B028",
+   "src": "position embedding",
+   "src_variants": [
+    "position embeddings"
+   ],
+   "target": "位置嵌入",
+   "policy": "translate",
+   "forbidden": [
+    "位置向量",
+    "定位嵌入"
+   ],
+   "note": "与 positional encoding 区分。"
+  },
+  {
+   "term_id": "B029",
+   "src": "attention mask",
+   "src_variants": [
+    "attention masks"
+   ],
+   "target": "注意力掩码",
+   "policy": "translate",
+   "forbidden": [
+    "关注掩码",
+    "注意力蒙版"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "B030",
+   "src": "encoder layer",
+   "src_variants": [
+    "encoder layers"
+   ],
+   "target": "编码器层",
+   "policy": "translate",
+   "forbidden": [
+    "编码层",
+    "编码机层"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "B031",
+   "src": "hidden size",
+   "src_variants": [
+    "hidden dimension"
+   ],
+   "target": "隐藏层大小",
+   "target_variants": [
+    "隐藏维度"
+   ],
+   "policy": "translate",
+   "forbidden": [
+    "隐层尺寸",
+    "隐藏大小"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "B032",
+   "src": "self-attention head",
+   "src_variants": [
+    "self-attention heads"
+   ],
+   "target": "自注意力头",
+   "policy": "translate",
+   "forbidden": [
+    "自关注头",
+    "自注意力头部"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "B033",
+   "src": "feed-forward",
+   "src_variants": [
+    "feed forward"
+   ],
+   "target": "前馈",
+   "policy": "translate",
+   "forbidden": [
+    "前向反馈",
+    "喂入前馈"
+   ],
+   "note": "filter size 语境。"
+  },
+  {
+   "term_id": "B034",
+   "src": "GLUE",
+   "target": "GLUE",
+   "policy": "keep",
+   "forbidden": [
+    "胶水基准"
+   ],
+   "note": "评测集名保留。"
+  },
+  {
+   "term_id": "B035",
+   "src": "SQuAD",
+   "src_variants": [
+    "SQuAD v1.1",
+    "SQuAD v2.0"
+   ],
+   "target": "SQuAD",
+   "policy": "keep",
+   "forbidden": [
+    "问答数据集"
+   ],
+   "note": "数据集名保留。"
+  },
+  {
+   "term_id": "B036",
+   "src": "MNLI",
+   "target": "MNLI",
+   "policy": "keep",
+   "forbidden": [
+    "多类型自然语言推断"
+   ],
+   "note": "GLUE 任务名保留。"
+  },
+  {
+   "term_id": "T001",
+   "src": "Transformer",
+   "src_variants": [
+    "Transformer model",
+    "transformer"
+   ],
+   "target": "Transformer",
+   "target_full": "Transformer 模型",
+   "policy": "keep",
+   "forbidden": [
+    "变换器",
+    "转换器",
+    "变压器"
+   ],
+   "note": "模型专名，中文文献通常保留英文；首次可写“Transformer 模型”。"
+  },
+  {
+   "term_id": "T002",
+   "src": "self-attention",
+   "src_variants": [
+    "self attention",
+    "self-attentions"
+   ],
+   "target": "自注意力",
+   "target_full": "自注意力机制",
+   "policy": "translate",
+   "forbidden": [
+    "自关注"
+   ],
+   "note": "与 intra-attention 区分：后者译“内部注意力”。"
+  },
+  {
+   "term_id": "T003",
+   "src": "scaled dot-product attention",
+   "src_variants": [
+    "scaled dot product attention"
+   ],
+   "target": "缩放点积注意力",
+   "policy": "translate",
+   "forbidden": [
+    "缩放点乘注意力",
+    "比例点积注意力"
+   ],
+   "note": "论文核心注意力变体，标题、图注、正文必须统一。"
+  },
+  {
+   "term_id": "T004",
+   "src": "multi-head attention",
+   "src_variants": [
+    "multi head attention",
+    "multi-headed attention"
+   ],
+   "target": "多头注意力",
+   "policy": "translate",
+   "forbidden": [
+    "多头部注意力",
+    "多磁头注意力"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "T005",
+   "src": "attention head",
+   "src_variants": [
+    "attention heads"
+   ],
+   "target": "注意力头",
+   "policy": "translate",
+   "forbidden": [
+    "注意力头部",
+    "关注头"
+   ],
+   "note": "复数译“注意力头”，不加“部”。"
+  },
+  {
+   "term_id": "T006",
+   "src": "attention mechanism",
+   "src_variants": [
+    "attention mechanisms"
+   ],
+   "target": "注意力机制",
+   "policy": "translate",
+   "forbidden": [
+    "关注机制",
+    "注意力机理"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "T007",
+   "src": "encoder",
+   "src_variants": [
+    "encoders"
+   ],
+   "target": "编码器",
+   "policy": "translate",
+   "forbidden": [
+    "编译器",
+    "编码机"
+   ],
+   "note": "与 compiler 区分。"
+  },
+  {
+   "term_id": "T008",
+   "src": "decoder",
+   "src_variants": [
+    "decoders"
+   ],
+   "target": "解码器",
+   "policy": "translate",
+   "forbidden": [
+    "译码器",
+    "解码机"
+   ],
+   "note": "神经模型语境统一用“解码器”。"
+  },
+  {
+   "term_id": "T009",
+   "src": "encoder stack",
+   "src_variants": [
+    "stack of encoders",
+    "encoder stacks"
+   ],
+   "target": "编码器堆叠",
+   "policy": "translate",
+   "forbidden": [
+    "编码器栈"
+   ],
+   "note": "指 N=6 层组成的整体。"
+  },
+  {
+   "term_id": "T010",
+   "src": "sub-layer",
+   "src_variants": [
+    "sub-layers",
+    "sublayer",
+    "sublayers"
+   ],
+   "target": "子层",
+   "policy": "translate",
+   "forbidden": [
+    "亚层",
+    "分图层"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "T011",
+   "src": "residual connection",
+   "src_variants": [
+    "residual connections"
+   ],
+   "target": "残差连接",
+   "policy": "translate",
+   "forbidden": [
+    "剩余连接",
+    "残余连接"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "T012",
+   "src": "layer normalization",
+   "src_variants": [
+    "layer normalisation",
+    "layer norm"
+   ],
+   "target": "层归一化",
+   "policy": "translate",
+   "forbidden": [
+    "图层归一化",
+    "层标准化"
+   ],
+   "note": "LayerNorm 保留英文缩写可接受。"
+  },
+  {
+   "term_id": "T013",
+   "src": "positional encoding",
+   "src_variants": [
+    "positional encodings",
+    "position encoding"
+   ],
+   "target": "位置编码",
+   "policy": "translate",
+   "forbidden": [
+    "定位编码",
+    "位置向量编码"
+   ],
+   "note": "与 learned positional embedding 区分。"
+  },
+  {
+   "term_id": "T014",
+   "src": "position-wise feed-forward network",
+   "src_variants": [
+    "position-wise feed-forward networks",
+    "positionwise feed-forward network",
+    "position-wise feed forward network"
+   ],
+   "target": "逐位置前馈网络",
+   "policy": "translate",
+   "forbidden": [
+    "位置级前馈网络",
+    "逐位置前馈神经网络"
+   ],
+   "note": "论文 §3.3 标题；FFN 首次出现可括注。"
+  },
+  {
+   "term_id": "T015",
+   "src": "sequence transduction",
+   "src_variants": [
+    "sequence transduction model",
+    "sequence transduction models"
+   ],
+   "target": "序列转换",
+   "policy": "translate",
+   "forbidden": [
+    "序列传导",
+    "序列转导"
+   ],
+   "note": "指 seq2seq 类任务。"
+  },
+  {
+   "term_id": "T016",
+   "src": "sequence-to-sequence",
+   "src_variants": [
+    "sequence to sequence",
+    "seq2seq"
+   ],
+   "target": "序列到序列",
+   "policy": "translate",
+   "forbidden": [
+    "序列对序列",
+    "端到端序列"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "T017",
+   "src": "machine translation",
+   "src_variants": [
+    "machine translation task"
+   ],
+   "target": "机器翻译",
+   "policy": "translate",
+   "forbidden": [
+    "机器译制",
+    "自动翻译"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "T018",
+   "src": "BLEU",
+   "src_variants": [
+    "BLEU score",
+    "BLEU scores"
+   ],
+   "target": "BLEU",
+   "target_full": "BLEU 分数",
+   "policy": "keep",
+   "forbidden": [
+    "蓝色分数",
+    "BLEU 得分率"
+   ],
+   "note": "指标名保留英文；说“BLEU 分数”可接受。"
+  },
+  {
+   "term_id": "T019",
+   "src": "WMT 2014",
+   "src_variants": [
+    "WMT"
+   ],
+   "target": "WMT 2014",
+   "policy": "keep",
+   "forbidden": [
+    "2014 世界机器翻译大赛"
+   ],
+   "note": "评测集名称保留。"
+  },
+  {
+   "term_id": "T020",
+   "src": "newstest2013",
+   "src_variants": [
+    "newstest 2013"
+   ],
+   "target": "newstest2013",
+   "policy": "keep",
+   "forbidden": [
+    "新闻测试 2013"
+   ],
+   "note": "数据集名称保留。"
+  },
+  {
+   "term_id": "T021",
+   "src": "attention distribution",
+   "src_variants": [
+    "attention distributions"
+   ],
+   "target": "注意力分布",
+   "policy": "translate",
+   "forbidden": [
+    "关注分布",
+    "注意力分配表"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "T022",
+   "src": "query",
+   "src_variants": [
+    "queries"
+   ],
+   "target": "查询",
+   "target_full": "查询向量",
+   "policy": "translate",
+   "forbidden": [
+    "询问",
+    "查询语句"
+   ],
+   "note": "Q 矩阵语境；译“查询向量”时含“查询”，审计可命中。"
+  },
+  {
+   "term_id": "T023",
+   "src": "key-value pair",
+   "src_variants": [
+    "key-value pairs",
+    "key value pair",
+    "key value pairs"
+   ],
+   "target": "键值对",
+   "policy": "translate",
+   "forbidden": [
+    "键-值对",
+    "关键值对"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "T024",
+   "src": "dot product",
+   "src_variants": [
+    "dot products"
+   ],
+   "target": "点积",
+   "policy": "translate",
+   "forbidden": [
+    "点乘",
+    "点乘积"
+   ],
+   "note": "与 element-wise product 区分。"
+  },
+  {
+   "term_id": "T025",
+   "src": "additive attention",
+   "src_variants": [
+    "additive attention mechanism"
+   ],
+   "target": "加性注意力",
+   "policy": "translate",
+   "forbidden": [
+    "加法注意力",
+    "加和注意力"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "T026",
+   "src": "compatibility function",
+   "src_variants": [
+    "compatibility functions"
+   ],
+   "target": "兼容性函数",
+   "policy": "translate",
+   "forbidden": [
+    "相容函数",
+    "匹配度函数"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "T027",
+   "src": "softmax",
+   "src_variants": [
+    "softmax function"
+   ],
+   "target": "softmax",
+   "policy": "keep",
+   "forbidden": [
+    "软最大",
+    "柔性最大值"
+   ],
+   "note": "函数名保留英文小写。"
+  },
+  {
+   "term_id": "T028",
+   "src": "token",
+   "src_variants": [
+    "tokens"
+   ],
+   "target": "词元",
+   "policy": "translate",
+   "forbidden": [
+    "令牌"
+   ],
+   "note": "NLP 语境统一“词元”；“标记”在本术语表中禁用，避免与 marker 混淆。"
+  },
+  {
+   "term_id": "T029",
+   "src": "embedding",
+   "src_variants": [
+    "embeddings"
+   ],
+   "target": "嵌入",
+   "target_full": "嵌入表示",
+   "policy": "translate",
+   "forbidden": [
+    "嵌入层向量",
+    "嵌套"
+   ],
+   "note": "embedding layer 另条锁定。"
+  },
+  {
+   "term_id": "T030",
+   "src": "embedding layer",
+   "src_variants": [
+    "embedding layers"
+   ],
+   "target": "嵌入层",
+   "policy": "translate",
+   "forbidden": [
+    "嵌套层",
+    "嵌入图层"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "T031",
+   "src": "vocabulary",
+   "src_variants": [
+    "vocabularies"
+   ],
+   "target": "词表",
+   "policy": "translate",
+   "forbidden": [
+    "词汇表",
+    "字典"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "T032",
+   "src": "beam search",
+   "src_variants": [
+    "beam-search"
+   ],
+   "target": "束搜索",
+   "policy": "translate",
+   "forbidden": [
+    "波束搜索",
+    "集束搜索"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "T033",
+   "src": "checkpoint averaging",
+   "src_variants": [
+    "checkpoint average"
+   ],
+   "target": "检查点平均",
+   "policy": "translate",
+   "forbidden": [
+    "断点平均",
+    "检查点均值化"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "T034",
+   "src": "label smoothing",
+   "src_variants": [
+    "label smoothing value"
+   ],
+   "target": "标签平滑",
+   "policy": "translate",
+   "forbidden": [
+    "标记平滑",
+    "标签光滑化"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "T035",
+   "src": "dropout",
+   "src_variants": [
+    "dropout rate"
+   ],
+   "target": "dropout",
+   "policy": "keep",
+   "forbidden": [
+    "丢弃法",
+    "失活"
+   ],
+   "note": "方法名保留英文；中文论文亦常用“丢弃法”，本表统一保留。"
+  },
+  {
+   "term_id": "T036",
+   "src": "learning rate",
+   "src_variants": [
+    "learning rates"
+   ],
+   "target": "学习率",
+   "policy": "translate",
+   "forbidden": [
+    "学习速率",
+    "训练速率"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "T037",
+   "src": "warmup",
+   "src_variants": [
+    "warm-up",
+    "warmup steps"
+   ],
+   "target": "预热",
+   "policy": "translate",
+   "forbidden": [
+    "热身",
+    "升温"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "T038",
+   "src": "Adam",
+   "src_variants": [
+    "Adam optimizer"
+   ],
+   "target": "Adam",
+   "policy": "keep",
+   "forbidden": [
+    "亚当优化器"
+   ],
+   "note": "优化器名保留。"
+  },
+  {
+   "term_id": "T039",
+   "src": "weight decay",
+   "src_variants": [
+    "weight decay rate"
+   ],
+   "target": "权重衰减",
+   "policy": "translate",
+   "forbidden": [
+    "权重衰退",
+    "权重腐蚀"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "T040",
+   "src": "batch size",
+   "src_variants": [
+    "batch sizes",
+    "batches"
+   ],
+   "target": "批大小",
+   "policy": "translate",
+   "forbidden": [
+    "批次大小",
+    "批量尺寸"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "T041",
+   "src": "perplexity",
+   "src_variants": [
+    "perplexities"
+   ],
+   "target": "困惑度",
+   "policy": "translate",
+   "forbidden": [
+    "迷惑度"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "T042",
+   "src": "constituency parsing",
+   "src_variants": [
+    "constituency parser"
+   ],
+   "target": "成分句法分析",
+   "policy": "translate",
+   "forbidden": [
+    "选民解析"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "T043",
+   "src": "recurrent neural network",
+   "src_variants": [
+    "recurrent neural networks",
+    "RNN",
+    "RNNs"
+   ],
+   "target": "循环神经网络",
+   "target_full": "循环神经网络（RNN）",
+   "policy": "translate",
+   "forbidden": [
+    "递归神经网络",
+    "回归神经网络"
+   ],
+   "note": "RNN 首次出现括注。"
+  },
+  {
+   "term_id": "T044",
+   "src": "convolutional neural network",
+   "src_variants": [
+    "convolutional neural networks",
+    "CNN",
+    "CNNs"
+   ],
+   "target": "卷积神经网络",
+   "target_full": "卷积神经网络（CNN）",
+   "policy": "translate",
+   "forbidden": [
+    "摺积神经网络"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "T045",
+   "src": "long short-term memory",
+   "src_variants": [
+    "long short term memory",
+    "LSTM"
+   ],
+   "target": "长短期记忆",
+   "target_full": "长短期记忆（LSTM）",
+   "policy": "translate",
+   "forbidden": [
+    "长短时记忆",
+    "长短期内存"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "T046",
+   "src": "state of the art",
+   "src_variants": [
+    "state-of-the-art",
+    "SOTA"
+   ],
+   "target": "当前最优",
+   "target_full": "当前最优（state of the art）",
+   "policy": "translate",
+   "forbidden": [
+    "艺术状态",
+    "最新艺术"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "T047",
+   "src": "generalization",
+   "src_variants": [
+    "generalisation",
+    "generalize"
+   ],
+   "target": "泛化",
+   "policy": "translate",
+   "forbidden": [
+    "推广",
+    "一般化"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "T048",
+   "src": "hyperparameter",
+   "src_variants": [
+    "hyperparameters",
+    "hyper-parameter"
+   ],
+   "target": "超参数",
+   "policy": "translate",
+   "forbidden": [
+    "超级参数"
+   ],
+   "note": "表格与正文统一“超参数”。"
+  },
+  {
+   "term_id": "T049",
+   "src": "model variation",
+   "src_variants": [
+    "model variations"
+   ],
+   "target": "模型变体",
+   "policy": "translate",
+   "forbidden": [
+    "模型变化",
+    "模型变异"
+   ],
+   "note": "§6.2 标题。"
+  },
+  {
+   "term_id": "T050",
+   "src": "base model",
+   "src_variants": [
+    "base models"
+   ],
+   "target": "基础模型",
+   "policy": "translate",
+   "forbidden": [
+    "基线模型",
+    "基本模型"
+   ],
+   "note": "指 base Transformer 配置，不是 baseline。"
+  },
+  {
+   "term_id": "T051",
+   "src": "computational complexity",
+   "src_variants": [
+    "computational complexities"
+   ],
+   "target": "计算复杂度",
+   "policy": "translate",
+   "forbidden": [
+    "运算复杂度",
+    "计算复杂性"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "T052",
+   "src": "sequential operation",
+   "src_variants": [
+    "sequential operations"
+   ],
+   "target": "顺序操作",
+   "policy": "translate",
+   "forbidden": [
+    "串行操作",
+    "序列操作"
+   ],
+   "note": "表 1 表头。"
+  },
+  {
+   "term_id": "T053",
+   "src": "maximum path length",
+   "src_variants": [
+    "maximum path lengths"
+   ],
+   "target": "最大路径长度",
+   "policy": "translate",
+   "forbidden": [
+    "最大通路长度"
+   ],
+   "note": "表 1 表头。"
+  },
+  {
+   "term_id": "T054",
+   "src": "kernel size",
+   "src_variants": [
+    "kernel sizes",
+    "kernel width"
+   ],
+   "target": "卷积核大小",
+   "target_variants": [
+    "卷积核宽度"
+   ],
+   "policy": "translate",
+   "forbidden": [
+    "核尺寸",
+    "内核大小"
+   ],
+   "note": "卷积层语境；kernel width 可译“卷积核宽度”。"
+  },
+  {
+   "term_id": "T055",
+   "src": "ensemble",
+   "src_variants": [
+    "ensembles",
+    "ensemble model"
+   ],
+   "target": "集成",
+   "target_full": "集成模型",
+   "policy": "translate",
+   "forbidden": [
+    "集合",
+    "合唱团"
+   ],
+   "note": ""
+  }
+ ]
+}

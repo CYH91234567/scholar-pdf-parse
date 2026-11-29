@@ -1,0 +1,519 @@
+{
+  "schema": "scholar-paper-translate/glossary@1",
+  "direction": "en-zh",
+  "domain": "预训练语言模型（BERT）",
+  "version": "1.0.0",
+  "updated": "2026-11-27",
+  "maintainer": "scholar-paper-translate",
+  "notes": "BERT 专名与任务名以中文 NLP 文献惯用译法为准。与通用 ML 术语表合并使用时，术语 ID 不冲突（B 前缀）。",
+  "entries": [
+    {
+      "term_id": "B001",
+      "src": "BERT",
+      "src_variants": [
+        "BERT model"
+      ],
+      "target": "BERT",
+      "target_full": "BERT 模型",
+      "policy": "keep",
+      "forbidden": [
+        "伯特",
+        "贝特"
+      ],
+      "note": "模型专名保留英文。"
+    },
+    {
+      "term_id": "B002",
+      "src": "pre-training",
+      "src_variants": [
+        "pretraining",
+        "pre-trained",
+        "pre-train"
+      ],
+      "target": "预训练",
+      "policy": "translate",
+      "forbidden": [
+        "前置训练",
+        "预先训练"
+      ],
+      "note": "与 fine-tuning 成对出现。"
+    },
+    {
+      "term_id": "B003",
+      "src": "fine-tuning",
+      "src_variants": [
+        "finetuning",
+        "fine-tune",
+        "fine-tuned"
+      ],
+      "target": "微调",
+      "policy": "translate",
+      "forbidden": [
+        "精细调优",
+        "良好调优"
+      ],
+      "note": "下游任务适配阶段统一“微调”。"
+    },
+    {
+      "term_id": "B004",
+      "src": "bidirectional",
+      "src_variants": [
+        "bi-directional"
+      ],
+      "target": "双向",
+      "policy": "translate",
+      "forbidden": [
+        "双方向",
+        "双向性"
+      ],
+      "note": "指左右上下文同时建模。"
+    },
+    {
+      "term_id": "B005",
+      "src": "masked language model",
+      "src_variants": [
+        "masked language modeling",
+        "masked LM",
+        "MLM"
+      ],
+      "target": "掩码语言模型",
+      "target_full": "掩码语言模型（MLM）",
+      "policy": "translate",
+      "forbidden": [
+        "遮蔽语言模型",
+        "蒙版语言模型",
+        "掩蔽语言模型"
+      ],
+      "note": "首次出现可括注 MLM。"
+    },
+    {
+      "term_id": "B006",
+      "src": "next sentence prediction",
+      "src_variants": [
+        "next-sentence prediction",
+        "NSP"
+      ],
+      "target": "下一句预测",
+      "target_full": "下一句预测（NSP）",
+      "policy": "translate",
+      "forbidden": [
+        "下句预测",
+        "下一句预估"
+      ],
+      "note": ""
+    },
+    {
+      "term_id": "B007",
+      "src": "[CLS]",
+      "target": "[CLS]",
+      "policy": "keep",
+      "forbidden": [
+        "[分类]"
+      ],
+      "note": "特殊词元原样保留。"
+    },
+    {
+      "term_id": "B008",
+      "src": "[SEP]",
+      "target": "[SEP]",
+      "policy": "keep",
+      "forbidden": [
+        "[分隔]"
+      ],
+      "note": "特殊词元原样保留。"
+    },
+    {
+      "term_id": "B009",
+      "src": "[MASK]",
+      "target": "[MASK]",
+      "policy": "keep",
+      "forbidden": [
+        "[掩码]"
+      ],
+      "note": "特殊词元原样保留。"
+    },
+    {
+      "term_id": "B010",
+      "src": "WordPiece",
+      "src_variants": [
+        "word piece",
+        "wordpiece"
+      ],
+      "target": "WordPiece",
+      "policy": "keep",
+      "forbidden": [
+        "词片",
+        "词块"
+      ],
+      "note": "BERT 分词算法名保留英文；与 Attention 论文的 word-piece 译法分开管理。"
+    },
+    {
+      "term_id": "B011",
+      "src": "subword",
+      "src_variants": [
+        "subwords",
+        "sub-word"
+      ],
+      "target": "子词",
+      "policy": "translate",
+      "forbidden": [
+        "子单词",
+        "次词"
+      ],
+      "note": ""
+    },
+    {
+      "term_id": "B012",
+      "src": "downstream task",
+      "src_variants": [
+        "downstream tasks"
+      ],
+      "target": "下游任务",
+      "policy": "translate",
+      "forbidden": [
+        "后续任务",
+        "下行任务"
+      ],
+      "note": ""
+    },
+    {
+      "term_id": "B013",
+      "src": "natural language inference",
+      "src_variants": [
+        "NLI"
+      ],
+      "target": "自然语言推断",
+      "target_full": "自然语言推断（NLI）",
+      "policy": "translate",
+      "forbidden": [
+        "自然语言推理",
+        "自然语言演绎"
+      ],
+      "note": "GLUE 任务之一；中文文献亦用“推理”，本表锁定“推断”。"
+    },
+    {
+      "term_id": "B014",
+      "src": "question answering",
+      "src_variants": [
+        "QA",
+        "question-answering"
+      ],
+      "target": "问答",
+      "target_full": "问答（QA）",
+      "policy": "translate",
+      "forbidden": [
+        "问题回答",
+        "提问回答"
+      ],
+      "note": ""
+    },
+    {
+      "term_id": "B015",
+      "src": "named entity recognition",
+      "src_variants": [
+        "NER"
+      ],
+      "target": "命名实体识别",
+      "target_full": "命名实体识别（NER）",
+      "policy": "translate",
+      "forbidden": [
+        "命名主体识别",
+        "专名识别"
+      ],
+      "note": ""
+    },
+    {
+      "term_id": "B016",
+      "src": "sentence pair",
+      "src_variants": [
+        "sentence pairs"
+      ],
+      "target": "句子对",
+      "policy": "translate",
+      "forbidden": [
+        "句对",
+        "句子配对"
+      ],
+      "note": ""
+    },
+    {
+      "term_id": "B017",
+      "src": "cloze task",
+      "src_variants": [
+        "cloze"
+      ],
+      "target": "完形填空任务",
+      "policy": "translate",
+      "forbidden": [
+        "克漏字任务"
+      ],
+      "note": ""
+    },
+    {
+      "term_id": "B018",
+      "src": "language model",
+      "src_variants": [
+        "language models",
+        "LM"
+      ],
+      "target": "语言模型",
+      "policy": "translate",
+      "forbidden": [
+        "语文模型",
+        "语模型"
+      ],
+      "note": ""
+    },
+    {
+      "term_id": "B019",
+      "src": "autoencoder",
+      "src_variants": [
+        "auto-encoder"
+      ],
+      "target": "自编码器",
+      "policy": "translate",
+      "forbidden": [
+        "自动编码器",
+        "自编码机"
+      ],
+      "note": ""
+    },
+    {
+      "term_id": "B020",
+      "src": "corpus",
+      "src_variants": [
+        "corpora"
+      ],
+      "target": "语料库",
+      "policy": "translate",
+      "forbidden": [
+        "语料集",
+        "文集"
+      ],
+      "note": ""
+    },
+    {
+      "term_id": "B021",
+      "src": "benchmark dataset",
+      "src_variants": [
+        "benchmark suite",
+        "benchmark datasets"
+      ],
+      "target": "基准数据集",
+      "policy": "translate",
+      "forbidden": [
+        "标杆",
+        "基准测试集"
+      ],
+      "note": "GLUE 等评测集合语境。"
+    },
+    {
+      "term_id": "B022",
+      "src": "transfer learning",
+      "src_variants": [
+        "transfer learning"
+      ],
+      "target": "迁移学习",
+      "policy": "translate",
+      "forbidden": [
+        "传递学习",
+        "转移学习"
+      ],
+      "note": ""
+    },
+    {
+      "term_id": "B023",
+      "src": "task-specific",
+      "src_variants": [
+        "task specific"
+      ],
+      "target": "任务特定",
+      "target_variants": [
+        "任务专用"
+      ],
+      "policy": "translate",
+      "forbidden": [
+        "特定任务型",
+        "任务特殊"
+      ],
+      "note": "修饰架构/参数。"
+    },
+    {
+      "term_id": "B024",
+      "src": "input representation",
+      "src_variants": [
+        "input representations"
+      ],
+      "target": "输入表示",
+      "policy": "translate",
+      "forbidden": [
+        "输入表征",
+        "输入表达"
+      ],
+      "note": "§3.1 标题。"
+    },
+    {
+      "term_id": "B025",
+      "src": "special token",
+      "src_variants": [
+        "special tokens"
+      ],
+      "target": "特殊词元",
+      "policy": "translate",
+      "forbidden": [
+        "特殊标记",
+        "专用符号"
+      ],
+      "note": ""
+    },
+    {
+      "term_id": "B026",
+      "src": "segment embedding",
+      "src_variants": [
+        "segment embeddings"
+      ],
+      "target": "段嵌入",
+      "policy": "translate",
+      "forbidden": [
+        "句子段嵌入",
+        "分段嵌入"
+      ],
+      "note": ""
+    },
+    {
+      "term_id": "B027",
+      "src": "token embedding",
+      "src_variants": [
+        "token embeddings"
+      ],
+      "target": "词元嵌入",
+      "policy": "translate",
+      "forbidden": [
+        "标记嵌入",
+        "令牌嵌入"
+      ],
+      "note": ""
+    },
+    {
+      "term_id": "B028",
+      "src": "position embedding",
+      "src_variants": [
+        "position embeddings"
+      ],
+      "target": "位置嵌入",
+      "policy": "translate",
+      "forbidden": [
+        "位置向量",
+        "定位嵌入"
+      ],
+      "note": "与 positional encoding 区分。"
+    },
+    {
+      "term_id": "B029",
+      "src": "attention mask",
+      "src_variants": [
+        "attention masks"
+      ],
+      "target": "注意力掩码",
+      "policy": "translate",
+      "forbidden": [
+        "关注掩码",
+        "注意力蒙版"
+      ],
+      "note": ""
+    },
+    {
+      "term_id": "B030",
+      "src": "encoder layer",
+      "src_variants": [
+        "encoder layers"
+      ],
+      "target": "编码器层",
+      "policy": "translate",
+      "forbidden": [
+        "编码层",
+        "编码机层"
+      ],
+      "note": ""
+    },
+    {
+      "term_id": "B031",
+      "src": "hidden size",
+      "src_variants": [
+        "hidden dimension"
+      ],
+      "target": "隐藏层大小",
+      "target_variants": [
+        "隐藏维度"
+      ],
+      "policy": "translate",
+      "forbidden": [
+        "隐层尺寸",
+        "隐藏大小"
+      ],
+      "note": ""
+    },
+    {
+      "term_id": "B032",
+      "src": "self-attention head",
+      "src_variants": [
+        "self-attention heads"
+      ],
+      "target": "自注意力头",
+      "policy": "translate",
+      "forbidden": [
+        "自关注头",
+        "自注意力头部"
+      ],
+      "note": ""
+    },
+    {
+      "term_id": "B033",
+      "src": "feed-forward",
+      "src_variants": [
+        "feed forward"
+      ],
+      "target": "前馈",
+      "policy": "translate",
+      "forbidden": [
+        "前向反馈",
+        "喂入前馈"
+      ],
+      "note": "filter size 语境。"
+    },
+    {
+      "term_id": "B034",
+      "src": "GLUE",
+      "target": "GLUE",
+      "policy": "keep",
+      "forbidden": [
+        "胶水基准"
+      ],
+      "note": "评测集名保留。"
+    },
+    {
+      "term_id": "B035",
+      "src": "SQuAD",
+      "src_variants": [
+        "SQuAD v1.1",
+        "SQuAD v2.0"
+      ],
+      "target": "SQuAD",
+      "policy": "keep",
+      "forbidden": [
+        "问答数据集"
+      ],
+      "note": "数据集名保留。"
+    },
+    {
+      "term_id": "B036",
+      "src": "MNLI",
+      "target": "MNLI",
+      "policy": "keep",
+      "forbidden": [
+        "多类型自然语言推断"
+      ],
+      "note": "GLUE 任务名保留。"
+    }
+  ]
+}
