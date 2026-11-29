@@ -1,0 +1,268 @@
+{
+  "schema": "scholar-pdf-parse/structure@1",
+  "document": {
+    "title": "Table 1 summarizes the four checks we run.",
+    "authors": null,
+    "affiliations": null,
+    "abstract": null,
+    "keywords": null,
+    "doi": null,
+    "title_block": "S004",
+    "lang": "en"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "printed": "1",
+      "width": 595.0,
+      "height": 792.0,
+      "chars": 1414,
+      "scanned": false,
+      "garbled": false,
+      "columns": 2,
+      "column_boxes": [
+        [
+          72.0,
+          258.0
+        ],
+        [
+          258.0,
+          465.6
+        ]
+      ],
+      "gutters": [
+        258.0
+      ],
+      "ocr": null,
+      "tables": 0,
+      "tables_rejected": []
+    },
+    {
+      "page": 2,
+      "printed": "2",
+      "width": 595.0,
+      "height": 792.0,
+      "chars": 1414,
+      "scanned": false,
+      "garbled": false,
+      "columns": 2,
+      "column_boxes": [
+        [
+          72.0,
+          258.0
+        ],
+        [
+          258.0,
+          465.6
+        ]
+      ],
+      "gutters": [
+        258.0
+      ],
+      "ocr": null,
+      "tables": 0,
+      "tables_rejected": []
+    }
+  ],
+  "sections": [
+    {
+      "id": "SEC1",
+      "level": 1,
+      "title": "References",
+      "numbering": null,
+      "full_title": "References",
+      "canonical": "references",
+      "page": 1,
+      "bbox": [
+        306.0,
+        426.9,
+        346.9,
+        437.89
+      ],
+      "block_id": "S011",
+      "parent": null,
+      "path": [
+        "References"
+      ]
+    },
+    {
+      "id": "SEC2",
+      "level": 1,
+      "title": "References",
+      "numbering": null,
+      "full_title": "References",
+      "canonical": "references",
+      "page": 2,
+      "bbox": [
+        306.0,
+        426.9,
+        346.9,
+        437.89
+      ],
+      "block_id": "S024",
+      "parent": null,
+      "path": [
+        "References"
+      ]
+    }
+  ],
+  "tables": [],
+  "figures": [],
+  "equations": [],
+  "references": [
+    {
+      "n": 1,
+      "marker": "[1]",
+      "marker_style": "bracket",
+      "text": "Synthetic Sample. 2026. A two-column example generated on the fly by reproduce.py.",
+      "page": 1,
+      "bbox": [
+        306.0,
+        444.4,
+        454.51,
+        484.39
+      ],
+      "block_id": "S012",
+      "offset_in_block": 0,
+      "year": 2026
+    },
+    {
+      "n": 2,
+      "marker": "[2]",
+      "marker_style": "bracket",
+      "text": "Placeholder entry used only to exercise reference parsing. reproduce.py · generated at run time 1 Introduction Two-column layouts are the common case in scientific PDFs, and naive text extraction reads them line by line across the gutter, so the sentence order no longer matches the page. This sample exists only to exercise the reading-order logic, not to test any scientific claim of this paper. 2 Method We detect the gutter from a 1pt vertical histogram that counts Check what it proves C1/C4 text kept, order fixed only lines of typical in-column width, C5/C7 tables and outline then order blocks column by column instead of by bare y coordinate. The full rule set lives in the skill, not in this sample.",
+      "page": 1,
+      "bbox": [
+        306.0,
+        508.4,
+        424.73,
+        530.89
+      ],
+      "block_id": "S013",
+      "offset_in_block": 0,
+      "continued": true
+    },
+    {
+      "n": 3,
+      "marker": "3",
+      "marker_style": "bare",
+      "text": "Results On the synthetic sample the baseline interleaves almost every adjacent pair while the skill output keeps pairs inside a column. The exact numbers are computed at run time and written to results/metrics.json, so this file never carries a hand-typed score.",
+      "page": 2,
+      "bbox": [
+        306.0,
+        101.4,
+        449.18,
+        170.39
+      ],
+      "block_id": "S019",
+      "offset_in_block": 0,
+      "continued": true
+    },
+    {
+      "n": 4,
+      "marker": "4",
+      "marker_style": "bare",
+      "text": "Conclusion Reading order is the precondition for every downstream step: translation, question answering and table reuse all break when neighbouring sentences come from different columns. Fixing it once fixes them all.",
+      "page": 2,
+      "bbox": [
+        306.0,
+        269.9,
+        435.39,
+        309.89
+      ],
+      "block_id": "S021",
+      "offset_in_block": 0,
+      "continued": true
+    },
+    {
+      "n": 1,
+      "marker": "[1]",
+      "marker_style": "bracket",
+      "text": "Synthetic Sample. 2026. A two-column example generated on the fly by reproduce.py.",
+      "page": 2,
+      "bbox": [
+        306.0,
+        444.4,
+        454.51,
+        484.39
+      ],
+      "block_id": "S025",
+      "offset_in_block": 0,
+      "year": 2026
+    },
+    {
+      "n": 2,
+      "marker": "[2]",
+      "marker_style": "bracket",
+      "text": "Placeholder entry used only to exercise reference parsing.",
+      "page": 2,
+      "bbox": [
+        306.0,
+        508.4,
+        424.73,
+        530.89
+      ],
+      "block_id": "S026",
+      "offset_in_block": 0
+    }
+  ],
+  "footnotes": [],
+  "chrome": [
+    {
+      "page": 1,
+      "bbox": [
+        72.0,
+        44.95,
+        424.44,
+        64.19
+      ],
+      "text": "Synthetic Two-Column Sample for Reading-Order Check"
+    },
+    {
+      "page": 1,
+      "bbox": [
+        293.5,
+        742.33,
+        298.5,
+        754.69
+      ],
+      "text": "1"
+    },
+    {
+      "page": 2,
+      "bbox": [
+        72.0,
+        44.95,
+        424.44,
+        64.19
+      ],
+      "text": "Synthetic Two-Column Sample for Reading-Order Check"
+    },
+    {
+      "page": 2,
+      "bbox": [
+        293.5,
+        742.33,
+        298.5,
+        754.69
+      ],
+      "text": "2"
+    }
+  ],
+  "ocr": {
+    "used": false,
+    "pages": 0,
+    "page_list": [],
+    "mean_score": 0.0,
+    "engine": null
+  },
+  "stats": {
+    "sections": 2,
+    "tables": 0,
+    "figures": 0,
+    "equations": 0,
+    "equations_numbered": 0,
+    "references": 6,
+    "merged_cells": 0
+  }
+}

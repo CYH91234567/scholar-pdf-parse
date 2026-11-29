@@ -1,0 +1,6 @@
+# scholar-pdf-parse 依赖（Python >= 3.10）
+# 核心：页面几何 / 文字层 / 位图 / 表格线 / 渲染
+pymupdf>=1.23            # 本机实测 2.1；旧别名 import fitz 亦可
+# 可选：扫描页 OCR（缺失时只输出渲染页 + 低置信标记）
+rapidocr-onnxruntime>=1.3 ; python_version >= "3.10"
+# 可选备用（任一即可，ocr.py 按顺序探测）：paddleocr / pytesseract

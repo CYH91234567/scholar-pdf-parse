@@ -1,0 +1,134 @@
+{
+  "schema": "scholar-pdf-parse/qa@1",
+  "document": "synthetic_2col.pdf",
+  "overall": "pass",
+  "checks": [
+    {
+      "id": "C1",
+      "name": "字符覆盖（全文逐字）",
+      "status": "pass",
+      "metric": "recall=1.0000（缺失 0 字）",
+      "detail": {
+        "overall": 1.0,
+        "per_page": [
+          {
+            "page": 1,
+            "recall": 1.0,
+            "missing_chars": 0
+          },
+          {
+            "page": 2,
+            "recall": 1.0,
+            "missing_chars": 0
+          }
+        ],
+        "worst_page": {
+          "page": 1,
+          "recall": 1.0,
+          "missing_chars": 0
+        },
+        "raw_chars": 2170,
+        "out_chars": 2170,
+        "missing": 0,
+        "worst_chars": []
+      }
+    },
+    {
+      "id": "C2",
+      "name": "漏段检测（原文块是否都进入输出）",
+      "status": "pass",
+      "metric": "未覆盖块 0 个",
+      "detail": {
+        "missing": []
+      }
+    },
+    {
+      "id": "C3",
+      "name": "页眉页脚剔除",
+      "status": "pass",
+      "metric": "检出 1 种页眉页脚，正文残留 0 处",
+      "detail": {
+        "detected": [
+          "SyntheticTwoColumnSampleforReadingOrderCheck"
+        ],
+        "leaks": []
+      }
+    },
+    {
+      "id": "C4",
+      "name": "阅读顺序（串栏/错行）",
+      "status": "pass",
+      "metric": "跨栏段落 0，同行横向冲突 0，异常横跳 0",
+      "detail": {
+        "cross_column": [],
+        "row_conflicts": [],
+        "x_jumps": []
+      }
+    },
+    {
+      "id": "C5",
+      "name": "表格行列与合并单元格",
+      "status": "pass",
+      "metric": "0 张表中 0 张需复核",
+      "detail": {
+        "weak_tables": []
+      }
+    },
+    {
+      "id": "C6",
+      "name": "公式编号与符号",
+      "status": "pass",
+      "metric": "0 个公式，0 个带编号，编号丢失 0，LaTeX 缺失 0",
+      "detail": {
+        "numbered": [],
+        "lost_number": [],
+        "latex_missing": [],
+        "unnumbered_by_source": 0
+      }
+    },
+    {
+      "id": "C7",
+      "name": "章节层级与参考文献",
+      "status": "pass",
+      "metric": "2 个章节标题，最大层级 1，参考文献 6 条",
+      "detail": {
+        "headless": false,
+        "ref_section": true,
+        "references": 6
+      }
+    },
+    {
+      "id": "C8",
+      "name": "字体编码（乱码/私用区）",
+      "status": "pass",
+      "metric": "私用区字符 0，替换字符 0",
+      "detail": {
+        "pua": 0,
+        "fffd": 0
+      }
+    },
+    {
+      "id": "C9",
+      "name": "扫描件识别置信",
+      "status": "skipped",
+      "metric": "无扫描页，未启用 OCR",
+      "detail": {}
+    },
+    {
+      "id": "C10",
+      "name": "段落接续（相邻段该接未接）",
+      "status": "pass",
+      "metric": "相邻段该接未接 0 处；另有 0 段原文即未以标点收尾（公式/图表插入所致，字符完整度见 C1）",
+      "detail": {
+        "suspect": [],
+        "open_ended_blocks": 0,
+        "scope": "仅正文段（有 section_id、字号接近正文、≥40 字符）"
+      }
+    }
+  ],
+  "human_checklist": [
+    "抽查 3 个 body 段落的 bbox，与 PDF 阅读器坐标是否吻合（X0,Y0,X1,Y1，单位 pt，左上原点）",
+    "打开 assets/ 内任一图表裁剪件，确认与原文图表一致且未跨入相邻栏"
+  ],
+  "sections": 2
+}

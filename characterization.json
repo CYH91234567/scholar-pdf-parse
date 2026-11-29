@@ -1,0 +1,56 @@
+{
+  "schema": "characterization/v1",
+  "applicability": "not_applicable_to_numerical_reproduction",
+  "task_kind": "skill_authoring",
+  "statement": "本题交付的是 PDF 解析 Skill，不是对某篇论文数值结果的复现，因此没有“论文报告值 vs 复现值”的偏差表。下面只声明三项可核验的能力对照（对照物是基线 Agent 的 get_text(sort=True) 结果与合成真值），数值都来自本机实跑。",
+  "deviations_from_paper": [
+    {
+      "target": "reading_order_interleave_rate(BERT, 16p, 2-col)",
+      "metric": "relative_error",
+      "reference_value": 1.0,
+      "actual_value": 0.0,
+      "tolerance": 0.1,
+      "score": 1.0,
+      "explanation": "基线（page.get_text sort=True，按行 y 排序）同横行相邻行对跨栏占比 0.9410；本 Skill 按栏序输出为 0.0000。reference 取 1.0 表示“不应有任何跨栏行对”。"
+    },
+    {
+      "target": "reading_order_interleave_rate(AAS zh, 25p, 2-col)",
+      "metric": "relative_error",
+      "reference_value": 1.0,
+      "actual_value": 0.0,
+      "tolerance": 0.1,
+      "score": 1.0,
+      "explanation": "基线 0.9566 → 0.0000（同一把尺子，tools/bench.py）。"
+    },
+    {
+      "target": "merged_cell_recall(synthetic complex table)",
+      "metric": "exact_match",
+      "reference_value": 4,
+      "actual_value": 4,
+      "tolerance": 0,
+      "score": 1.0,
+      "explanation": "合成样张带真值（syn_complex_table.gt.json）：4 个合并单元格（2 个 rowspan + 2 个 colspan）位置全部命中。"
+    },
+    {
+      "target": "char_recall(text layer)",
+      "metric": "relative_error",
+      "reference_value": 1.0,
+      "actual_value": 1.0,
+      "tolerance": 0.01,
+      "score": 1.0,
+      "explanation": "四个样本（BERT / AAS / 扫描件 / 合成表）字符召回均为 1.0000；扫描件为 OCR 结果，均分 0.913、待复核 1 行，已在 qa_report 点名。"
+    }
+  ],
+  "failure_modes": [
+    {"mode": "有打开密码的加密 PDF", "observed": "parse_pdf 返回 unsupported(3)", "action": "不猜密码，提示用户解密后重跑；result.json 记原因"},
+    {"mode": "无文字层扫描件 + 机器无 OCR", "observed": "OCRUnavailable，status=partial", "action": "渲染原页到 preview/，标低置信，交多模态或人工"},
+    {"mode": "图表被栅格化成图片", "observed": "单元格为空、C5 warn", "action": "只给图 + 题注，标 method=image_table，不外推数值"},
+    {"mode": "中文问题检索英文正文", "observed": "coverage<0.5，标 low_coverage + language_hint", "action": "提示换正文语言的关键词再查，不拿低覆盖片段作答"}
+  ],
+  "parameter_sensitivity": [
+    {"parameter": "栏检测沟槽宽度阈值", "effect": "过宽会漏判双栏（回到串栏），过窄会把单栏宽行误判为两栏", "setting": "只统计栏内典型宽度行的 1pt 直方图，通栏标题不计入"},
+    {"parameter": "OCR dpi", "effect": "300dpi 足够常规扫描件；正文小字失败时退 420dpi", "setting": "300 → 420 自动重试"},
+    {"parameter": "检索 coverage 阈值", "effect": "0.5 以下视为“只撞上一个词”，标 low_coverage", "setting": "multi-term 查询要求覆盖 ≥50% 查询词"}
+  ],
+  "notes": "所有数值均可用仓库脚本复算：python tools/bench.py --runs <run> --pdf <pdf> --gt @auto；四个案例的 result.json 为运行产物，未放入提交包。"
+}

@@ -1,0 +1,495 @@
+{
+  "schema": "scholar-pdf-parse/evidence@1",
+  "units": {
+    "S001": {
+      "page": 1,
+      "bbox": [
+        72.0,
+        69.4,
+        230.72,
+        199.39
+      ],
+      "kind": "paragraph",
+      "method": "pymupdf_text_layer",
+      "confidence": "high",
+      "source": "text_layer",
+      "in_raw_layer": true,
+      "columns": [
+        0
+      ]
+    },
+    "S002": {
+      "page": 1,
+      "bbox": [
+        72.0,
+        223.4,
+        208.94,
+        274.89
+      ],
+      "kind": "paragraph",
+      "method": "pymupdf_text_layer",
+      "confidence": "high",
+      "source": "text_layer",
+      "in_raw_layer": true,
+      "columns": [
+        0
+      ]
+    },
+    "S003": {
+      "page": 1,
+      "bbox": [
+        72.0,
+        298.9,
+        222.3,
+        385.39
+      ],
+      "kind": "paragraph",
+      "method": "pymupdf_text_layer",
+      "confidence": "high",
+      "source": "text_layer",
+      "in_raw_layer": false,
+      "columns": [
+        0
+      ]
+    },
+    "S004": {
+      "page": 1,
+      "bbox": [
+        72.0,
+        409.4,
+        228.94,
+        420.39
+      ],
+      "kind": "title",
+      "method": "pymupdf_text_layer",
+      "confidence": "high",
+      "source": "text_layer",
+      "in_raw_layer": true,
+      "columns": [
+        0
+      ]
+    },
+    "S005": {
+      "page": 1,
+      "bbox": [
+        72.0,
+        444.4,
+        197.82,
+        466.89
+      ],
+      "kind": "paragraph",
+      "method": "pymupdf_text_layer",
+      "confidence": "high",
+      "source": "text_layer",
+      "in_raw_layer": true,
+      "columns": [
+        0
+      ]
+    },
+    "S006": {
+      "page": 1,
+      "bbox": [
+        306.0,
+        101.4,
+        449.18,
+        170.39
+      ],
+      "kind": "paragraph",
+      "method": "pymupdf_text_layer",
+      "confidence": "high",
+      "source": "text_layer",
+      "in_raw_layer": true,
+      "columns": [
+        1
+      ]
+    },
+    "S007": {
+      "page": 1,
+      "bbox": [
+        306.0,
+        194.4,
+        465.62,
+        245.89
+      ],
+      "kind": "paragraph",
+      "method": "pymupdf_text_layer",
+      "confidence": "high",
+      "source": "text_layer",
+      "in_raw_layer": true,
+      "columns": [
+        1
+      ]
+    },
+    "S008": {
+      "page": 1,
+      "bbox": [
+        306.0,
+        269.9,
+        435.39,
+        309.89
+      ],
+      "kind": "paragraph",
+      "method": "pymupdf_text_layer",
+      "confidence": "high",
+      "source": "text_layer",
+      "in_raw_layer": true,
+      "columns": [
+        1
+      ]
+    },
+    "S009": {
+      "page": 1,
+      "bbox": [
+        306.0,
+        316.4,
+        462.07,
+        367.89
+      ],
+      "kind": "paragraph",
+      "method": "pymupdf_text_layer",
+      "confidence": "high",
+      "source": "text_layer",
+      "in_raw_layer": true,
+      "columns": [
+        1
+      ]
+    },
+    "S010": {
+      "page": 1,
+      "bbox": [
+        306.0,
+        391.9,
+        404.26,
+        402.89
+      ],
+      "kind": "paragraph",
+      "method": "pymupdf_text_layer",
+      "confidence": "high",
+      "source": "text_layer",
+      "in_raw_layer": true,
+      "columns": [
+        1
+      ]
+    },
+    "S011": {
+      "page": 1,
+      "bbox": [
+        306.0,
+        426.9,
+        346.9,
+        437.89
+      ],
+      "kind": "heading",
+      "method": "pymupdf_text_layer",
+      "confidence": "high",
+      "source": "text_layer",
+      "in_raw_layer": true,
+      "columns": [
+        1
+      ]
+    },
+    "S012": {
+      "page": 1,
+      "bbox": [
+        306.0,
+        444.4,
+        454.51,
+        484.39
+      ],
+      "kind": "reference_group",
+      "method": "pymupdf_text_layer",
+      "confidence": "high",
+      "source": "text_layer",
+      "in_raw_layer": true,
+      "columns": [
+        1
+      ]
+    },
+    "S013": {
+      "page": 1,
+      "bbox": [
+        306.0,
+        508.4,
+        424.73,
+        530.89
+      ],
+      "kind": "reference_group",
+      "method": "pymupdf_text_layer",
+      "confidence": "high",
+      "source": "text_layer",
+      "in_raw_layer": true,
+      "columns": [
+        1
+      ]
+    },
+    "S014": {
+      "page": 2,
+      "bbox": [
+        72.0,
+        69.4,
+        230.72,
+        199.39
+      ],
+      "kind": "paragraph",
+      "method": "pymupdf_text_layer",
+      "confidence": "high",
+      "source": "text_layer",
+      "in_raw_layer": true,
+      "columns": [
+        0
+      ]
+    },
+    "S015": {
+      "page": 2,
+      "bbox": [
+        72.0,
+        223.4,
+        208.94,
+        274.89
+      ],
+      "kind": "paragraph",
+      "method": "pymupdf_text_layer",
+      "confidence": "high",
+      "source": "text_layer",
+      "in_raw_layer": true,
+      "columns": [
+        0
+      ]
+    },
+    "S016": {
+      "page": 2,
+      "bbox": [
+        72.0,
+        298.9,
+        222.3,
+        385.39
+      ],
+      "kind": "paragraph",
+      "method": "pymupdf_text_layer",
+      "confidence": "high",
+      "source": "text_layer",
+      "in_raw_layer": false,
+      "columns": [
+        0
+      ]
+    },
+    "S017": {
+      "page": 2,
+      "bbox": [
+        72.0,
+        409.4,
+        228.94,
+        420.39
+      ],
+      "kind": "caption",
+      "method": "pymupdf_text_layer",
+      "confidence": "high",
+      "source": "text_layer",
+      "in_raw_layer": true,
+      "columns": [
+        0
+      ]
+    },
+    "S018": {
+      "page": 2,
+      "bbox": [
+        72.0,
+        444.4,
+        197.82,
+        466.89
+      ],
+      "kind": "paragraph",
+      "method": "pymupdf_text_layer",
+      "confidence": "high",
+      "source": "text_layer",
+      "in_raw_layer": true,
+      "columns": [
+        0
+      ]
+    },
+    "S019": {
+      "page": 2,
+      "bbox": [
+        306.0,
+        101.4,
+        449.18,
+        170.39
+      ],
+      "kind": "reference_group",
+      "method": "pymupdf_text_layer",
+      "confidence": "high",
+      "source": "text_layer",
+      "in_raw_layer": true,
+      "columns": [
+        1
+      ]
+    },
+    "S020": {
+      "page": 2,
+      "bbox": [
+        306.0,
+        194.4,
+        465.62,
+        245.89
+      ],
+      "kind": "paragraph",
+      "method": "pymupdf_text_layer",
+      "confidence": "high",
+      "source": "text_layer",
+      "in_raw_layer": true,
+      "columns": [
+        1
+      ]
+    },
+    "S021": {
+      "page": 2,
+      "bbox": [
+        306.0,
+        269.9,
+        435.39,
+        309.89
+      ],
+      "kind": "reference_group",
+      "method": "pymupdf_text_layer",
+      "confidence": "high",
+      "source": "text_layer",
+      "in_raw_layer": true,
+      "columns": [
+        1
+      ]
+    },
+    "S022": {
+      "page": 2,
+      "bbox": [
+        306.0,
+        316.4,
+        462.07,
+        367.89
+      ],
+      "kind": "paragraph",
+      "method": "pymupdf_text_layer",
+      "confidence": "high",
+      "source": "text_layer",
+      "in_raw_layer": true,
+      "columns": [
+        1
+      ]
+    },
+    "S023": {
+      "page": 2,
+      "bbox": [
+        306.0,
+        391.9,
+        404.26,
+        402.89
+      ],
+      "kind": "paragraph",
+      "method": "pymupdf_text_layer",
+      "confidence": "high",
+      "source": "text_layer",
+      "in_raw_layer": true,
+      "columns": [
+        1
+      ]
+    },
+    "S024": {
+      "page": 2,
+      "bbox": [
+        306.0,
+        426.9,
+        346.9,
+        437.89
+      ],
+      "kind": "heading",
+      "method": "pymupdf_text_layer",
+      "confidence": "high",
+      "source": "text_layer",
+      "in_raw_layer": true,
+      "columns": [
+        1
+      ]
+    },
+    "S025": {
+      "page": 2,
+      "bbox": [
+        306.0,
+        444.4,
+        454.51,
+        484.39
+      ],
+      "kind": "reference_group",
+      "method": "pymupdf_text_layer",
+      "confidence": "high",
+      "source": "text_layer",
+      "in_raw_layer": true,
+      "columns": [
+        1
+      ]
+    },
+    "S026": {
+      "page": 2,
+      "bbox": [
+        306.0,
+        508.4,
+        424.73,
+        530.89
+      ],
+      "kind": "reference_group",
+      "method": "pymupdf_text_layer",
+      "confidence": "high",
+      "source": "text_layer",
+      "in_raw_layer": true,
+      "columns": [
+        1
+      ]
+    },
+    "R001": {
+      "page": 1,
+      "bbox": [
+        306.0,
+        444.4,
+        454.51,
+        484.39
+      ],
+      "kind": "reference",
+      "block": "S012",
+      "offset": 0
+    },
+    "R002": {
+      "page": 1,
+      "bbox": [
+        306.0,
+        508.4,
+        424.73,
+        530.89
+      ],
+      "kind": "reference",
+      "block": "S013",
+      "offset": 0
+    },
+    "R003": {
+      "page": 2,
+      "bbox": [
+        306.0,
+        101.4,
+        449.18,
+        170.39
+      ],
+      "kind": "reference",
+      "block": "S019",
+      "offset": 0
+    },
+    "R004": {
+      "page": 2,
+      "bbox": [
+        306.0,
+        269.9,
+        435.39,
+        309.89
+      ],
+      "kind": "reference",
+      "block": "S021",
+      "offset": 0
+    }
+  }
+}

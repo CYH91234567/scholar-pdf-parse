@@ -1,0 +1,175 @@
+{
+  "arm_version": "1.1",
+  "paper": {
+    "title": "阅读01｜文献文档解析：把一篇论文读成 Agent 能接着用的结构化材料",
+    "challenge_id": "product-arena-08-3027d350",
+    "year": 2026,
+    "authors": "Bohrium Playground 产品赛第 08 题（题目本身不提供待复现的原论文）",
+    "target_claims": [
+      "交付物是一份可装配的 Skill，而不是一次性脚本：/app/submission/SKILL.md + scripts 应能被平台直接装载到 /skills/weekly-skill 执行",
+      "给定 /input/case.json 与材料 PDF，Skill 必须产出符合 output_contract 的 /app/output/result.json，并对无法由确定性代码完成的字段如实标 pending 并附证据",
+      "阅读顺序（双栏串栏）必须被修正：同一份样张上，朴素按 y 排序的串栏率应显著高于 Skill 输出的串栏率"
+    ],
+    "target_figures": [],
+    "target_tables": []
+  },
+  "entrypoint": "src/reproduce.py",
+  "entrypoint_args": [],
+  "environment": {
+    "python_version": "3.13",
+    "dependencies": "requirements.txt（核心只有 pymupdf，OCR 可选 rapidocr-onnxruntime）",
+    "extra_packages": [
+      "pymupdf",
+      "rapidocr_onnxruntime"
+    ],
+    "gpu_required": false,
+    "estimated_runtime_minutes": 0.1
+  },
+  "data_sources": [
+    {
+      "name": "synthetic_2col.pdf",
+      "path": "execution/results/_build/synthetic_2col.pdf",
+      "license": "generated at run time, no third-party content"
+    }
+  ],
+  "execution": {
+    "log_path": "execution/run.log",
+    "exit_code": 0,
+    "ran_at": "2026-11-28T23:50:54+08:00",
+    "ran_by": "agent:scholar-pdf-parse",
+    "wall_time_s": 2.07,
+    "artifacts": [
+      {
+        "id": "artifact-out-1",
+        "path": "outputs/README.md",
+        "type": "data",
+        "checksum_sha256": "6732f299b32cb2b357f97609b0bba789f5cb6cec9256292811bdfe274c2df960"
+      },
+      {
+        "id": "artifact-out-2",
+        "path": "outputs/checks/metrics.json",
+        "type": "data",
+        "checksum_sha256": "2cf94bae8d649f339ac2de74c67c1f65c1738863141a62409aafcdb8406303b1"
+      },
+      {
+        "id": "artifact-out-3",
+        "path": "outputs/checks/paper.md",
+        "type": "data",
+        "checksum_sha256": "99d24b29da2fcdc55621698482f21870890055627055031424bd3e04b2bca18c"
+      },
+      {
+        "id": "artifact-out-4",
+        "path": "outputs/checks/qa_report.json",
+        "type": "data",
+        "checksum_sha256": "6496a2ccf8c2c1585fe71385c8f0880cc3a1d3734d21888be2235bcecc8f55ac"
+      },
+      {
+        "id": "metrics",
+        "path": "execution/results/metrics.json",
+        "type": "metric",
+        "format": "json",
+        "checksum_sha256": "2cf94bae8d649f339ac2de74c67c1f65c1738863141a62409aafcdb8406303b1"
+      },
+      {
+        "id": "runlog",
+        "path": "execution/run.log",
+        "type": "log",
+        "format": "txt",
+        "checksum_sha256": "7fa7cf12ebede791642f7f2378181c0e5bd7d52c4571d807150908e2b8bf784c"
+      },
+      {
+        "id": "qa",
+        "path": "execution/results/_build/parse/qa_report.json",
+        "type": "metric",
+        "format": "json",
+        "checksum_sha256": "6496a2ccf8c2c1585fe71385c8f0880cc3a1d3734d21888be2235bcecc8f55ac"
+      },
+      {
+        "id": "blocks",
+        "path": "execution/results/_build/parse/blocks.jsonl",
+        "type": "data",
+        "format": "json",
+        "checksum_sha256": "57afe731d35f29ea30895359e53f71e817118f0b20286e91e012c97370046bc4"
+      },
+      {
+        "id": "paper-md",
+        "path": "execution/results/_build/parse/paper.md",
+        "type": "data",
+        "format": "other",
+        "checksum_sha256": "99d24b29da2fcdc55621698482f21870890055627055031424bd3e04b2bca18c"
+      },
+      {
+        "id": "source-map",
+        "path": "execution/results/_build/parse/source_map.json",
+        "type": "table",
+        "format": "json",
+        "checksum_sha256": "60b76355478ae083ea5bcc4885cff71a1e03b9a262b0e815730335a67b0fdeb2"
+      },
+      {
+        "id": "sample-pdf",
+        "path": "execution/results/_build/synthetic_2col.pdf",
+        "type": "data",
+        "format": "pdf",
+        "checksum_sha256": "1ff061fe868e255a4f2232670c580b33311ac7226ebf1db6e53341a05e26e48a"
+      }
+    ]
+  },
+  "expected_outputs": [
+    {
+      "name": "reading_order_interleave_rate(BERT, 16p, 2-col)",
+      "type": "metric",
+      "produced_by": [
+        "metrics",
+        "blocks"
+      ],
+      "comparison_method": "relative_error",
+      "tolerance": 0.1
+    },
+    {
+      "name": "reading_order_interleave_rate(AAS zh, 25p, 2-col)",
+      "type": "metric",
+      "produced_by": [
+        "metrics",
+        "blocks"
+      ],
+      "comparison_method": "relative_error",
+      "tolerance": 0.1
+    },
+    {
+      "name": "merged_cell_recall(synthetic complex table)",
+      "type": "metric",
+      "produced_by": [
+        "source-map",
+        "paper-md"
+      ],
+      "comparison_method": "exact_match"
+    },
+    {
+      "name": "char_recall(text layer)",
+      "type": "metric",
+      "produced_by": [
+        "metrics",
+        "qa"
+      ],
+      "comparison_method": "relative_error",
+      "tolerance": 0.1
+    }
+  ],
+  "characterization": {
+    "path": "characterization.json"
+  },
+  "handoff": {
+    "hypothesis": "本题不是数值复现题：没有原论文与该复现的曲线。可变现的交付是把「读论文」做成一份能被平台直接装配的 Skill，并用同一样张上可现算的数字证明它确实改进了阅读顺序，其余需要理解与判断的字段交回 Agent。",
+    "next_owner_hint": {
+      "modality": "knowledge",
+      "suggested_role": "any-agent",
+      "rationale": "本题缺的是「这道题要判什么」的领域知识：把 /input/case.json + 材料 PDF 跑一遍，核对 result.json 的字段状态（filled/partial/pending）是否与材料实际可确定程度一致；pending 字段应带 evidence 与 orientation。knowledge/rag 两个模态留空，是因为题目不提供原论文语料，编一份假语料才是错的。"
+    },
+    "modality_notes": {
+      "execution": "reproduce.py 在提交包内自跑自证：现场合成 2 页双栏样张 → 解析 → 现算串栏率与召回，run.log + results/ 均由该次运行产出。",
+      "skills": "SKILL.md 为 v1.3.0 契约入口，scripts/run_case.py 把 case.json 映射成 result.json，scripts/query.py 提供带证据的检索。",
+      "trace": "trace/trace.jsonl 由本次会话真实 tool_call/tool_result 对转换而来（全部配对，时间戳按步序重构）。"
+    }
+  },
+  "trace": "trace/trace.jsonl"
+}

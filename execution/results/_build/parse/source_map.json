@@ -1,0 +1,529 @@
+{
+  "schema": "scholar-pdf-parse/source_map@1",
+  "compatible_with": [
+    "nature-reader/output-contract",
+    "nature-paper-card"
+  ],
+  "source": {
+    "file": "synthetic_2col.pdf",
+    "sha256": "1ff061fe868e255a4f2232670c580b33",
+    "pages": 2,
+    "lang": "en",
+    "doi": null,
+    "parser": "scholar-pdf-parse v1.2.1",
+    "options": {
+      "ocr": "auto",
+      "assets": "off",
+      "lang": "auto",
+      "equation_render": "latex",
+      "merge_continuation": false
+    }
+  },
+  "document": {
+    "title": "Table 1 summarizes the four checks we run.",
+    "authors": null,
+    "affiliations": null,
+    "abstract": null,
+    "keywords": null
+  },
+  "blocks": [
+    {
+      "id": "S001",
+      "page": 1,
+      "printed_page": "1",
+      "bbox": [
+        72.0,
+        69.4,
+        230.72,
+        199.39
+      ],
+      "kind": "paragraph",
+      "section": null,
+      "section_title": null,
+      "text": "reproduce.py · generated at run time 1 Introduction Two-column layouts are the common case in scientific PDFs, and naive text extraction reads them line by line across the gutter, so the sentence order no longer matches the page.",
+      "text_with_scripts": "reproduce.py · generated at run time 1 Introduction Two-column layouts are the common case in scientific PDFs, and naive text extraction reads them line by line across the gutter, so the sentence order no longer matches the page.",
+      "confidence": "high",
+      "method": "pymupdf_text_layer",
+      "asset": null
+    },
+    {
+      "id": "S002",
+      "page": 1,
+      "printed_page": "1",
+      "bbox": [
+        72.0,
+        223.4,
+        208.94,
+        274.89
+      ],
+      "kind": "paragraph",
+      "section": null,
+      "section_title": null,
+      "text": "This sample exists only to exercise the reading-order logic, not to test any scientific claim of this paper.",
+      "text_with_scripts": "This sample exists only to exercise the reading-order logic, not to test any scientific claim of this paper.",
+      "confidence": "high",
+      "method": "pymupdf_text_layer",
+      "asset": null
+    },
+    {
+      "id": "S003",
+      "page": 1,
+      "printed_page": "1",
+      "bbox": [
+        72.0,
+        298.9,
+        222.3,
+        385.39
+      ],
+      "kind": "paragraph",
+      "section": null,
+      "section_title": null,
+      "text": "2 Method We detect the gutter from a 1pt vertical histogram that counts Check what it proves C1/C4 text kept, order fixed only lines of typical in-column width, C5/C7 tables and outline then order blocks column by column instead of by bare y coordinate.",
+      "text_with_scripts": "2 Method We detect the gutter from a 1pt vertical histogram that counts Check what it proves C1/C4 text kept, order fixed only lines of typical in-column width, C5/C7 tables and outline then order blocks column by column instead of by bare y coordinate.",
+      "confidence": "high",
+      "method": "pymupdf_text_layer",
+      "asset": null
+    },
+    {
+      "id": "S004",
+      "page": 1,
+      "printed_page": "1",
+      "bbox": [
+        72.0,
+        409.4,
+        228.94,
+        420.39
+      ],
+      "kind": "title",
+      "section": null,
+      "section_title": null,
+      "text": "Table 1 summarizes the four checks we run.",
+      "text_with_scripts": "Table 1 summarizes the four checks we run.",
+      "confidence": "high",
+      "method": "pymupdf_text_layer",
+      "asset": null
+    },
+    {
+      "id": "S005",
+      "page": 1,
+      "printed_page": "1",
+      "bbox": [
+        72.0,
+        444.4,
+        197.82,
+        466.89
+      ],
+      "kind": "paragraph",
+      "section": null,
+      "section_title": null,
+      "text": "The full rule set lives in the skill, not in this sample.",
+      "text_with_scripts": "The full rule set lives in the skill, not in this sample.",
+      "confidence": "high",
+      "method": "pymupdf_text_layer",
+      "asset": null
+    },
+    {
+      "id": "S006",
+      "page": 1,
+      "printed_page": "1",
+      "bbox": [
+        306.0,
+        101.4,
+        449.18,
+        170.39
+      ],
+      "kind": "paragraph",
+      "section": null,
+      "section_title": null,
+      "text": "3 Results On the synthetic sample the baseline interleaves almost every adjacent pair while the skill output keeps pairs inside a column.",
+      "text_with_scripts": "3 Results On the synthetic sample the baseline interleaves almost every adjacent pair while the skill output keeps pairs inside a column.",
+      "confidence": "high",
+      "method": "pymupdf_text_layer",
+      "asset": null
+    },
+    {
+      "id": "S007",
+      "page": 1,
+      "printed_page": "1",
+      "bbox": [
+        306.0,
+        194.4,
+        465.62,
+        245.89
+      ],
+      "kind": "paragraph",
+      "section": null,
+      "section_title": null,
+      "text": "The exact numbers are computed at run time and written to results/metrics.json, so this file never carries a hand-typed score.",
+      "text_with_scripts": "The exact numbers are computed at run time and written to results/metrics.json, so this file never carries a hand-typed score.",
+      "confidence": "high",
+      "method": "pymupdf_text_layer",
+      "asset": null
+    },
+    {
+      "id": "S008",
+      "page": 1,
+      "printed_page": "1",
+      "bbox": [
+        306.0,
+        269.9,
+        435.39,
+        309.89
+      ],
+      "kind": "paragraph",
+      "section": null,
+      "section_title": null,
+      "text": "4 Conclusion Reading order is the precondition for every downstream step:",
+      "text_with_scripts": "4 Conclusion Reading order is the precondition for every downstream step:",
+      "confidence": "high",
+      "method": "pymupdf_text_layer",
+      "asset": null
+    },
+    {
+      "id": "S009",
+      "page": 1,
+      "printed_page": "1",
+      "bbox": [
+        306.0,
+        316.4,
+        462.07,
+        367.89
+      ],
+      "kind": "paragraph",
+      "section": null,
+      "section_title": null,
+      "text": "translation, question answering and table reuse all break when neighbouring sentences come from different columns.",
+      "text_with_scripts": "translation, question answering and table reuse all break when neighbouring sentences come from different columns.",
+      "confidence": "high",
+      "method": "pymupdf_text_layer",
+      "asset": null
+    },
+    {
+      "id": "S010",
+      "page": 1,
+      "printed_page": "1",
+      "bbox": [
+        306.0,
+        391.9,
+        404.26,
+        402.89
+      ],
+      "kind": "paragraph",
+      "section": null,
+      "section_title": null,
+      "text": "Fixing it once fixes them all.",
+      "text_with_scripts": "Fixing it once fixes them all.",
+      "confidence": "high",
+      "method": "pymupdf_text_layer",
+      "asset": null
+    },
+    {
+      "id": "S011",
+      "page": 1,
+      "printed_page": "1",
+      "bbox": [
+        306.0,
+        426.9,
+        346.9,
+        437.89
+      ],
+      "kind": "heading",
+      "section": "SEC1",
+      "section_title": "References",
+      "text": "References",
+      "text_with_scripts": "References",
+      "confidence": "high",
+      "method": "pymupdf_text_layer",
+      "asset": null
+    },
+    {
+      "id": "S012",
+      "page": 1,
+      "printed_page": "1",
+      "bbox": [
+        306.0,
+        444.4,
+        454.51,
+        484.39
+      ],
+      "kind": "reference_group",
+      "section": "SEC1",
+      "section_title": "References",
+      "text": "[1] Synthetic Sample. 2026. A two-column example generated on the fly by reproduce.py.",
+      "text_with_scripts": "[1] Synthetic Sample. 2026. A two-column example generated on the fly by reproduce.py.",
+      "confidence": "high",
+      "method": "pymupdf_text_layer",
+      "asset": null
+    },
+    {
+      "id": "S013",
+      "page": 1,
+      "printed_page": "1",
+      "bbox": [
+        306.0,
+        508.4,
+        424.73,
+        530.89
+      ],
+      "kind": "reference_group",
+      "section": "SEC1",
+      "section_title": "References",
+      "text": "[2] Placeholder entry used only to exercise reference parsing.",
+      "text_with_scripts": "[2] Placeholder entry used only to exercise reference parsing.",
+      "confidence": "high",
+      "method": "pymupdf_text_layer",
+      "asset": null
+    },
+    {
+      "id": "S014",
+      "page": 2,
+      "printed_page": "2",
+      "bbox": [
+        72.0,
+        69.4,
+        230.72,
+        199.39
+      ],
+      "kind": "paragraph",
+      "section": "SEC1",
+      "section_title": "References",
+      "text": "reproduce.py · generated at run time 1 Introduction Two-column layouts are the common case in scientific PDFs, and naive text extraction reads them line by line across the gutter, so the sentence order no longer matches the page.",
+      "text_with_scripts": "reproduce.py · generated at run time 1 Introduction Two-column layouts are the common case in scientific PDFs, and naive text extraction reads them line by line across the gutter, so the sentence order no longer matches the page.",
+      "confidence": "high",
+      "method": "pymupdf_text_layer",
+      "asset": null
+    },
+    {
+      "id": "S015",
+      "page": 2,
+      "printed_page": "2",
+      "bbox": [
+        72.0,
+        223.4,
+        208.94,
+        274.89
+      ],
+      "kind": "paragraph",
+      "section": "SEC1",
+      "section_title": "References",
+      "text": "This sample exists only to exercise the reading-order logic, not to test any scientific claim of this paper.",
+      "text_with_scripts": "This sample exists only to exercise the reading-order logic, not to test any scientific claim of this paper.",
+      "confidence": "high",
+      "method": "pymupdf_text_layer",
+      "asset": null
+    },
+    {
+      "id": "S016",
+      "page": 2,
+      "printed_page": "2",
+      "bbox": [
+        72.0,
+        298.9,
+        222.3,
+        385.39
+      ],
+      "kind": "paragraph",
+      "section": "SEC1",
+      "section_title": "References",
+      "text": "2 Method We detect the gutter from a 1pt vertical histogram that counts Check what it proves C1/C4 text kept, order fixed only lines of typical in-column width, C5/C7 tables and outline then order blocks column by column instead of by bare y coordinate.",
+      "text_with_scripts": "2 Method We detect the gutter from a 1pt vertical histogram that counts Check what it proves C1/C4 text kept, order fixed only lines of typical in-column width, C5/C7 tables and outline then order blocks column by column instead of by bare y coordinate.",
+      "confidence": "high",
+      "method": "pymupdf_text_layer",
+      "asset": null
+    },
+    {
+      "id": "S017",
+      "page": 2,
+      "printed_page": "2",
+      "bbox": [
+        72.0,
+        409.4,
+        228.94,
+        420.39
+      ],
+      "kind": "caption",
+      "section": "SEC1",
+      "section_title": "References",
+      "text": "Table 1 summarizes the four checks we run.",
+      "text_with_scripts": "Table 1 summarizes the four checks we run.",
+      "confidence": "high",
+      "method": "pymupdf_text_layer",
+      "asset": null
+    },
+    {
+      "id": "S018",
+      "page": 2,
+      "printed_page": "2",
+      "bbox": [
+        72.0,
+        444.4,
+        197.82,
+        466.89
+      ],
+      "kind": "paragraph",
+      "section": "SEC1",
+      "section_title": "References",
+      "text": "The full rule set lives in the skill, not in this sample.",
+      "text_with_scripts": "The full rule set lives in the skill, not in this sample.",
+      "confidence": "high",
+      "method": "pymupdf_text_layer",
+      "asset": null
+    },
+    {
+      "id": "S019",
+      "page": 2,
+      "printed_page": "2",
+      "bbox": [
+        306.0,
+        101.4,
+        449.18,
+        170.39
+      ],
+      "kind": "reference_group",
+      "section": "SEC1",
+      "section_title": "References",
+      "text": "3 Results On the synthetic sample the baseline interleaves almost every adjacent pair while the skill output keeps pairs inside a column.",
+      "text_with_scripts": "3 Results On the synthetic sample the baseline interleaves almost every adjacent pair while the skill output keeps pairs inside a column.",
+      "confidence": "high",
+      "method": "pymupdf_text_layer",
+      "asset": null
+    },
+    {
+      "id": "S020",
+      "page": 2,
+      "printed_page": "2",
+      "bbox": [
+        306.0,
+        194.4,
+        465.62,
+        245.89
+      ],
+      "kind": "paragraph",
+      "section": "SEC1",
+      "section_title": "References",
+      "text": "The exact numbers are computed at run time and written to results/metrics.json, so this file never carries a hand-typed score.",
+      "text_with_scripts": "The exact numbers are computed at run time and written to results/metrics.json, so this file never carries a hand-typed score.",
+      "confidence": "high",
+      "method": "pymupdf_text_layer",
+      "asset": null
+    },
+    {
+      "id": "S021",
+      "page": 2,
+      "printed_page": "2",
+      "bbox": [
+        306.0,
+        269.9,
+        435.39,
+        309.89
+      ],
+      "kind": "reference_group",
+      "section": "SEC1",
+      "section_title": "References",
+      "text": "4 Conclusion Reading order is the precondition for every downstream step:",
+      "text_with_scripts": "4 Conclusion Reading order is the precondition for every downstream step:",
+      "confidence": "high",
+      "method": "pymupdf_text_layer",
+      "asset": null
+    },
+    {
+      "id": "S022",
+      "page": 2,
+      "printed_page": "2",
+      "bbox": [
+        306.0,
+        316.4,
+        462.07,
+        367.89
+      ],
+      "kind": "paragraph",
+      "section": "SEC1",
+      "section_title": "References",
+      "text": "translation, question answering and table reuse all break when neighbouring sentences come from different columns.",
+      "text_with_scripts": "translation, question answering and table reuse all break when neighbouring sentences come from different columns.",
+      "confidence": "high",
+      "method": "pymupdf_text_layer",
+      "asset": null
+    },
+    {
+      "id": "S023",
+      "page": 2,
+      "printed_page": "2",
+      "bbox": [
+        306.0,
+        391.9,
+        404.26,
+        402.89
+      ],
+      "kind": "paragraph",
+      "section": "SEC1",
+      "section_title": "References",
+      "text": "Fixing it once fixes them all.",
+      "text_with_scripts": "Fixing it once fixes them all.",
+      "confidence": "high",
+      "method": "pymupdf_text_layer",
+      "asset": null
+    },
+    {
+      "id": "S024",
+      "page": 2,
+      "printed_page": "2",
+      "bbox": [
+        306.0,
+        426.9,
+        346.9,
+        437.89
+      ],
+      "kind": "heading",
+      "section": "SEC2",
+      "section_title": "References",
+      "text": "References",
+      "text_with_scripts": "References",
+      "confidence": "high",
+      "method": "pymupdf_text_layer",
+      "asset": null
+    },
+    {
+      "id": "S025",
+      "page": 2,
+      "printed_page": "2",
+      "bbox": [
+        306.0,
+        444.4,
+        454.51,
+        484.39
+      ],
+      "kind": "reference_group",
+      "section": "SEC2",
+      "section_title": "References",
+      "text": "[1] Synthetic Sample. 2026. A two-column example generated on the fly by reproduce.py.",
+      "text_with_scripts": "[1] Synthetic Sample. 2026. A two-column example generated on the fly by reproduce.py.",
+      "confidence": "high",
+      "method": "pymupdf_text_layer",
+      "asset": null
+    },
+    {
+      "id": "S026",
+      "page": 2,
+      "printed_page": "2",
+      "bbox": [
+        306.0,
+        508.4,
+        424.73,
+        530.89
+      ],
+      "kind": "reference_group",
+      "section": "SEC2",
+      "section_title": "References",
+      "text": "[2] Placeholder entry used only to exercise reference parsing.",
+      "text_with_scripts": "[2] Placeholder entry used only to exercise reference parsing.",
+      "confidence": "high",
+      "method": "pymupdf_text_layer",
+      "asset": null
+    }
+  ],
+  "equations": [],
+  "figures": [],
+  "tables": [],
+  "low_confidence_blocks": []
+}
